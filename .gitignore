@@ -1,0 +1,21 @@
+# Built files
+*.aar
+*.apk
+*.aab
+
+# Gradle
+.gradle/
+build/
+local.properties
+
+# Kotlin
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+*.swp
+*~
+
+# OS
+.DS_Store
